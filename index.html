@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blux Bot</title>
+<style>
+  body{font-family:system-ui,sans-serif;background:#F6F3FF;color:#171321;margin:0;padding:32px 18px;text-align:center}
+  .card{max-width:520px;margin:0 auto;background:#fff;border-radius:22px;padding:32px 24px;box-shadow:0 8px 30px rgba(109,40,217,.12)}
+  h1{margin:0 0 6px;font-size:34px}
+  p{color:#6B7280;line-height:1.55}
+  a.btn{display:inline-block;margin-top:18px;background:#6D28D9;color:#fff;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:14px}
+  .ver{margin-top:14px;font-size:14px;color:#6B7280}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Blux Bot</h1>
+  <p>Respostas automáticas no WhatsApp e no WhatsApp Business.
+  Você cadastra as regras de palavra-chave e resposta, e o bot responde
+  sozinho — uma resposta por mensagem, mesmo com o app fechado.</p>
+  <a class="btn" id="download" href="https://github.com/ai-apps-spec/Blux-Bot/releases/download/v1.0.0/Blux-Bot-v1.0.0.apk">Baixar o Blux Bot</a>
+  <div class="ver" id="version">Versão 1.0.0</div>
+  <p>Depois de instalar, conceda as permissões que o app pedir
+  (notificações, bateria e início automático). Sem elas, as regras
+  não funcionam. O próprio app avisa quando sair uma atualização.</p>
+</div>
+<script>
+fetch('version.json').then(r=>r.json()).then(v=>{
+  if(v.version){document.getElementById('version').textContent='Versão '+v.version;}
+  if(v.apkUrl){document.getElementById('download').href=v.apkUrl;}
+}).catch(()=>{});
+</script>
+</body>
+</html>
