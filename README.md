@@ -3,7 +3,7 @@
 App Android de respostas automáticas só para WhatsApp e WhatsApp Business.
 
 - **Baixar:** https://ai-apps-spec.github.io/Blux-Bot/
-- **Versão atual:** 1.0.2
+- **Versão atual:** 1.0.4
 - Pacote: `com.bluxbot.app`
 
 ## Como funciona

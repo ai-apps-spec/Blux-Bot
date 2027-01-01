@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "versionCode": 21,
-  "apkUrl": "https://github.com/ai-apps-spec/Blux-Bot/releases/download/v1.0.2/Blux-Bot-v1.0.2.apk",
-  "notes": "Chave liga/desliga no topo: desligado, o Blux Bot para totalmente e a notificação de ativo some."
+  "version": "1.0.4",
+  "versionCode": 23,
+  "apkUrl": "https://github.com/ai-apps-spec/Blux-Bot/releases/download/v1.0.4/Blux-Bot-v1.0.4.apk",
+  "notes": "Horário programado: respostas automáticas só entre os horários escolhidos. Correção da rolagem das regras."
 }
